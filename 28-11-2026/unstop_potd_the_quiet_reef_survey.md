@@ -328,7 +328,7 @@ function solveOptimal(n, L, K, g, t):
 import java.io.*;
 import java.util.*;
 
-class Solution {
+class Main {
     static class FastScanner {
         private final InputStream in;
         private final byte[] buffer = new byte[65536];
