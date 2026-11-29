@@ -287,7 +287,7 @@ flowchart TD
 import java.io.*;
 import java.util.*;
 
-public class Solution {
+public class Main {
     /**
      * Node representing an individual parameter state change in the transaction log.
      */
