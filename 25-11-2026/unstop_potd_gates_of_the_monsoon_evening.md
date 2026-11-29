@@ -305,7 +305,7 @@ flowchart TD
 import java.io.*;
 import java.util.*;
 
-public class Solution {
+public class Main {
     private static final int INF_W = 1_000_000_007;
 
     static int g, n;
