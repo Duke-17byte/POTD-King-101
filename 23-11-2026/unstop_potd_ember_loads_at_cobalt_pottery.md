@@ -261,7 +261,7 @@ flowchart TD
 import java.io.*;
 import java.util.*;
 
-class Solution {
+class Main {
     static class FastScanner {
         private final InputStream stream;
         private final byte[] buffer = new byte[1 << 16];
