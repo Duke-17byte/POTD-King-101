@@ -314,7 +314,7 @@ flowchart TD
 import java.io.*;
 import java.util.*;
 
-public class Solution {
+public class Main {
     private static final int MAX_SPECIES = 200000;
     private static int[] treeCount = new int[4 * (MAX_SPECIES + 1)];
     private static int[] treeBestId = new int[4 * (MAX_SPECIES + 1)];
