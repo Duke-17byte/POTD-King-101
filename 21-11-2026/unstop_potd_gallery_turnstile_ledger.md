@@ -312,7 +312,7 @@ flowchart TD
 import java.io.*;
 import java.util.*;
 
-class Solution {
+class Main {
     // High-performance custom I/O scanner for 200,000 integers
     static class FastScanner {
         private final InputStream stream;
