@@ -347,7 +347,7 @@ Reverses time so edge severances become edge additions. Identifies the bounded u
 import java.io.*;
 import java.util.*;
 
-class Solution {
+class Main {
 
     // Disjoint Set Union with component weight accumulation
     static class DSU {
