@@ -315,7 +315,7 @@ Maintain an ordered set (`std::set` in C++, `TreeSet` in Java) of free device ID
 import java.io.*;
 import java.util.*;
 
-class Solution {
+class Main {
 
     // Represents a busy device undergoing use or sanitisation
     static class BusyDevice implements Comparable<BusyDevice> {
